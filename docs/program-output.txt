@@ -1,0 +1,40 @@
+=== 1. New students ===
+Student{name='Aruzhan Bekova', id='SE-2401', major='Software Engineering', gpa=0.00, credits=0, honors=no}
+Student{name='Daniyar Seitkali', id='CS-2402', major='Computer Science', gpa=0.00, credits=0, honors=no}
+Student{name='Madina Omarova', id='IT-2403', major='Information Technology', gpa=0.00, credits=0, honors=no}
+Student{name='Timur Akhmetov', id='CS-2404', major='Computer Science', gpa=0.00, credits=0, honors=no}
+Student{name='Alina Nurlanova', id='SE-2405', major='Software Engineering', gpa=0.00, credits=0, honors=no}
+Student{name='Yerlan Zhumabek', id='CY-2406', major='Cybersecurity', gpa=0.00, credits=0, honors=no}
+
+=== 2. Updated students ===
+Student{name='Aruzhan Bekova', id='SE-2401', major='Software Engineering', gpa=3.85, credits=60, honors=yes}
+Student{name='Daniyar Seitkali', id='CS-2402', major='Computer Science', gpa=3.20, credits=75, honors=no}
+Student{name='Madina Omarova', id='IT-2403', major='Information Technology', gpa=3.55, credits=52, honors=yes}
+Student{name='Timur Akhmetov', id='CS-2404', major='Computer Science', gpa=2.90, credits=90, honors=no}
+Student{name='Alina Nurlanova', id='SE-2405', major='Software Engineering', gpa=3.95, credits=48, honors=yes}
+Student{name='Yerlan Zhumabek', id='CY-2406', major='Cybersecurity', gpa=3.10, credits=30, honors=no}
+
+=== 3. Student array processing ===
+Highest GPA student: Alina Nurlanova (3.95)
+Honors students: 3 of 6
+Total credits earned: 355
+
+=== 4. Course ===
+Course{name='Object-Oriented Programming', instructor='Dr. Askar Ibraimov', enrolled=5/5, averageGPA=3.49}
+  [0] Student{name='Aruzhan Bekova', id='SE-2401', major='Software Engineering', gpa=3.85, credits=60, honors=yes}
+  [1] Student{name='Daniyar Seitkali', id='CS-2402', major='Computer Science', gpa=3.20, credits=75, honors=no}
+  [2] Student{name='Madina Omarova', id='IT-2403', major='Information Technology', gpa=3.55, credits=52, honors=yes}
+  [3] Student{name='Timur Akhmetov', id='CS-2404', major='Computer Science', gpa=2.90, credits=90, honors=no}
+  [4] Student{name='Alina Nurlanova', id='SE-2405', major='Software Engineering', gpa=3.95, credits=48, honors=yes}
+Highest-credit student: Timur Akhmetov (90 credits)
+Course average GPA: 3.49
+
+=== 5. Error handling ===
+Invalid index: Invalid index: 10
+Occupied slot: Slot 0 is already occupied
+Null student: Student must not be null
+Invalid GPA: GPA must be between 0.0 and 4.0
+Negative credits: Credits to add must be positive
+Empty name: Name must not be empty
+Invalid course size: Course size must be positive
+After failed operations: Student{name='Daniyar Seitkali', id='CS-2402', major='Computer Science', gpa=3.20, credits=75, honors=no}
